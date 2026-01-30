@@ -1,0 +1,150 @@
+scribe their qualities, challenges, and contributions.</p>";
+    if (num === 2)
+        c.innerHTML = "<h2>Activity 2</h2><p>Create a simple ICT-based product or service and identify your target customers.</p>";
+    if (num === 3)
+        c.innerHTML = "<h2>Activity 3</h2><p>Evaluate yourself by identifying which entrepreneurial qualities you already possess.</p>";
+}
+
+/* ASSESSMENT */
+function loadAssessment(type) {
+    const c = document.getElementById("content");
+
+    if (type === "written")
+        c.innerHTML = `
+        <h2>Written Assessment</h2>
+        <p>Answer the following questions in paragraph form:</p>
+        <ol>
+            <li>Why are innovation and creativity important in ICT entrepreneurship?</li>
+            <li>How do resilience and risk-taking help entrepreneurs succeed?</li>
+            <li>Choose one ICT entrepreneur and explain why they inspire you.</li>
+        </ol>`;
+
+    if (type === "quiz")
+        c.innerHTML = `
+        <h2>Quiz</h2>
+        <ol>
+            <li>Who is the co-founder of Microsoft?</li>
+            <li>Which entrepreneur introduced the Windows operating system?</li>
+            <li>Who co-founded Apple Inc.?</li>
+            <li>What year was the Macintosh introduced?</li>
+            <li>Which Filipino entrepreneur developed the local bus concept?</li>
+            <li>Who founded Converge ICT Solutions?</li>
+            <li>Which industry does Winston Damarillo focus on?</li>
+            <li>What quality refers to the ability to recover from failure?</li>
+            <li>Why is being tech-savvy important for ICT entrepreneurs?</li>
+            <li>What quality helps entrepreneurs lead and inspire others?</li>
+        </ol>`;
+
+    if (type === "reflection")
+        c.innerHTML = `
+        <h2>Reflection</h2>
+        <p>Reflect on what you learned about ICT entrepreneurs and identify which qualities you want to improve.</p>`;
+}
+
+/* PERFORMANCE TASK */
+function loadPerformance(type) {
+    const c = document.getElementById("content");
+
+    if (type === "overview")
+        c.innerHTML = `
+        <h2>Task Overview</h2>
+        <p>Create a simple ICT business plan that demonstrates entrepreneurial qualities such as creativity, innovation, and problem-solving.</p>`;
+
+    if (type === "rubric")
+        c.innerHTML = `
+        <h2>Rubric</h2>
+        <ul>
+            <li>Creativity and innovation</li>
+            <li>Practicality and feasibility</li>
+            <li>Clarity of ideas and presentation</li>
+        </ul>`;
+
+    if (type === "output")
+        c.innerHTML = `
+        <h2>Output</h2>
+        <p>Submit a written business plan, poster, or digital presentation.</p>`;
+}
+
+/* ABOUT */
+function loadAbout() {
+    document.getElementById("content").innerHTML = `
+    <h2>Group Members</h2>
+    <ul>
+        <li>Garcia, Sebastein</li>
+        <li>Enriquez, Stefhanie</li>
+        <li>Bicalan, Ayessa</li>
+        <li>De Leon, Joanne</li>
+        <li>Dua, Pat</li>
+    </ul>`;
+}
+
+/* SIDEBAR */
+function loadSide(type) {
+    const c = document.getElementById("content");
+
+    if (type === "content") {
+        c.innerHTML = `
+        <h2 style="text-align:center;">Tech Leaders Global Impact and ICT Entrepreneur Qualities</h2>
+
+        <p><strong>Bill Gates</strong>, also known as William Henry Gates III, was born in 1955. He is the American co-founder of Microsoft and played a revolutionary role in developing the Windows operating system. He is a philanthropist focusing on global health, education, and poverty alleviation.</p><br>
+
+        <p><strong>Steve Jobs</strong>, born in 1955, was the American co-founder of Apple Inc. His creativity led to the invention of the <strong>Macintosh in 1984</strong>, the first computer with a GUI. He was also instrumental in Pixar and Toy Story.</p><br>
+
+        <p><strong>Dado Banatao</strong>, born in 1946, is a Filipino entrepreneur who developed the local bus concept and improved computer performance worldwide.</p><br>
+
+        <p><strong>Dennis Anthony H. Uy</strong>, born in 1966, founded Converge ICT Solutions. In 2023, he was appointed special envoy for digital transformation.</p><br>
+
+        <p><strong>Winston Damarillo</strong>, a Filipino entrepreneur, focuses on financial technology through Talino Venture Lab and BayaniPay.</p><br>
+
+        <h2>Qualities of ICT Entrepreneurs</h2>
+        <ol>
+            <li>Innovative</li>
+            <li>Risk-taker and resilient</li>
+            <li>Tech-savvy and adaptable</li>
+            <li>Creative and critical thinker</li>
+            <li>Problem solver</li>
+            <li>Visionary leader</li>
+            <li>Confident, focused, and determined</li>
+        </ol>`;
+    }
+
+    if (type === "perstandard") {
+        c.innerHTML = `
+        <h2>Performance Standard</h2>
+        <p>The learner demonstrates the ability to apply ICT entrepreneurial qualities in practical situations.</p>
+        <p>This includes analyzing real-life entrepreneurs, proposing solutions, and presenting ideas clearly and confidently.</p>`;
+    }
+
+    if (type === "constandard") {
+        c.innerHTML = `
+        <h2>Content Standard</h2>
+        <p>The learner demonstrates understanding of ICT entrepreneurship and the roles of entrepreneurs in society.</p>
+        <p>This covers innovation, leadership, digital transformation, and responsible use of technology.</p>`;
+    }
+
+    if (type === "learningcom") {
+        c.innerHTML = `
+        <h2>Learning Competencies</h2>
+        <p>At the end of the lesson, the learner should be able to:</p>
+        <ul>
+            <li>Identify qualities of successful ICT entrepreneurs</li>
+            <li>Explain the contributions of global and Filipino tech leaders</li>
+            <li>Apply entrepreneurial thinking to ICT-based problems</li>
+        </ul>`;
+    }
+
+    if (type === "objectives") {
+        c.innerHTML = `
+        <h2>Objectives</h2>
+        <p>By the end of the lesson, students should be able to:</p>
+        <ul>
+            <li>Describe the qualities of ICT entrepreneurs</li>
+            <li>Appreciate the impact of technology leaders</li>
+            <li>Develop confidence, creativity, and critical thinking</li>
+        </ul>`;
+    }
+}
+</script>
+
+</body>
+</html>
